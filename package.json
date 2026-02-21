@@ -15,7 +15,7 @@
     "@headlessui/react": "^2.2.4",
     "crypto-js": "^4.2.0",
     "formik": "^2.4.6",
-    "next": "15.3.2",
+    "next": "15.3.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-spinners": "^0.17.0",
